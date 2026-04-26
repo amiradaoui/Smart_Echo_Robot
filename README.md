@@ -21,7 +21,7 @@ Ouvrez un terminal dans votre workspace et compilez le package :
 cd ~/ros2_ws
 colcon build --packages-select echo_robot_project
 source install/setup.bash
-```bash
+```
 
 2. Lancer le nœud du robot
 Dans le même terminal, exécutez le nœud principal :
